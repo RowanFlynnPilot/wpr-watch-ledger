@@ -5375,6 +5375,363 @@
     "total": 2100,
     "flock": 1560
    }
+  },
+  {
+   "date": "2026-12-08",
+   "portals": {
+    "altoona pd": {
+     "vehicles_captured_30d": 164577,
+     "cameras": 11,
+     "searches_30d": 62,
+     "hotlist_hits_30d": 134
+    },
+    "appleton pd": {
+     "vehicles_captured_30d": 420996,
+     "cameras": 20,
+     "searches_30d": 141,
+     "hotlist_hits_30d": 64
+    },
+    "baraboo pd": {
+     "vehicles_captured_30d": 107705,
+     "cameras": 6,
+     "searches_30d": 0,
+     "hotlist_hits_30d": 1758
+    },
+    "bayfield county so": {
+     "vehicles_captured_30d": 28135,
+     "cameras": 8,
+     "searches_30d": 64,
+     "hotlist_hits_30d": 446
+    },
+    "columbus pd": {
+     "vehicles_captured_30d": 78472,
+     "cameras": 4,
+     "searches_30d": 16,
+     "hotlist_hits_30d": 28
+    },
+    "cottage grove pd": {
+     "vehicles_captured_30d": 0,
+     "cameras": 12,
+     "searches_30d": 0,
+     "hotlist_hits_30d": null
+    },
+    "cumberland pd": {
+     "vehicles_captured_30d": null,
+     "cameras": 4,
+     "searches_30d": 0,
+     "hotlist_hits_30d": 414
+    },
+    "dane county so": {
+     "vehicles_captured_30d": 747129,
+     "cameras": 24,
+     "searches_30d": 120,
+     "hotlist_hits_30d": 2888
+    },
+    "delafield pd": {
+     "vehicles_captured_30d": null,
+     "cameras": 9,
+     "searches_30d": 38,
+     "hotlist_hits_30d": 60
+    },
+    "dunn county so": {
+     "vehicles_captured_30d": null,
+     "cameras": 10,
+     "searches_30d": 94,
+     "hotlist_hits_30d": 23
+    },
+    "eau claire county so": {
+     "vehicles_captured_30d": null,
+     "cameras": 13,
+     "searches_30d": 30,
+     "hotlist_hits_30d": 97
+    },
+    "fitchburg pd": {
+     "vehicles_captured_30d": 3755,
+     "cameras": 3,
+     "searches_30d": 6,
+     "hotlist_hits_30d": null
+    },
+    "fond du lac pd": {
+     "vehicles_captured_30d": 0,
+     "cameras": 15,
+     "searches_30d": 0,
+     "hotlist_hits_30d": null
+    },
+    "germantown pd": {
+     "vehicles_captured_30d": 289541,
+     "cameras": 12,
+     "searches_30d": 62,
+     "hotlist_hits_30d": 436
+    },
+    "grafton pd": {
+     "vehicles_captured_30d": null,
+     "cameras": 9,
+     "searches_30d": 39,
+     "hotlist_hits_30d": 306
+    },
+    "grand chute pd": {
+     "vehicles_captured_30d": 0,
+     "cameras": 10,
+     "searches_30d": 0,
+     "hotlist_hits_30d": null
+    },
+    "grant county so": {
+     "vehicles_captured_30d": null,
+     "cameras": null,
+     "searches_30d": 0,
+     "hotlist_hits_30d": null
+    },
+    "green bay pd": {
+     "vehicles_captured_30d": 408503,
+     "cameras": 42,
+     "searches_30d": 393,
+     "hotlist_hits_30d": 5485
+    },
+    "green lake county so": {
+     "vehicles_captured_30d": null,
+     "cameras": 9,
+     "searches_30d": 3,
+     "hotlist_hits_30d": 196
+    },
+    "greendale pd": {
+     "vehicles_captured_30d": null,
+     "cameras": 6,
+     "searches_30d": 12,
+     "hotlist_hits_30d": null
+    },
+    "greenfield pd": {
+     "vehicles_captured_30d": null,
+     "cameras": 25,
+     "searches_30d": 194,
+     "hotlist_hits_30d": 3452
+    },
+    "hudson pd": {
+     "vehicles_captured_30d": 263683,
+     "cameras": 16,
+     "searches_30d": 105,
+     "hotlist_hits_30d": 494
+    },
+    "manitowoc pd": {
+     "vehicles_captured_30d": 175287,
+     "cameras": 13,
+     "searches_30d": 218,
+     "hotlist_hits_30d": null
+    },
+    "maple bluff pd": {
+     "vehicles_captured_30d": 63401,
+     "cameras": 17,
+     "searches_30d": 20,
+     "hotlist_hits_30d": 65
+    },
+    "marathon county so": {
+     "vehicles_captured_30d": 388191,
+     "cameras": 10,
+     "searches_30d": 104,
+     "hotlist_hits_30d": 859
+    },
+    "menasha pd": {
+     "vehicles_captured_30d": 0,
+     "cameras": 8,
+     "searches_30d": 0,
+     "hotlist_hits_30d": null
+    },
+    "menomonee falls pd": {
+     "vehicles_captured_30d": null,
+     "cameras": 18,
+     "searches_30d": 86,
+     "hotlist_hits_30d": 720
+    },
+    "mequon pd": {
+     "vehicles_captured_30d": 227083,
+     "cameras": 8,
+     "searches_30d": 42,
+     "hotlist_hits_30d": 155
+    },
+    "milwaukee pd": {
+     "vehicles_captured_30d": null,
+     "cameras": 38,
+     "searches_30d": 178,
+     "hotlist_hits_30d": 1578
+    },
+    "monona pd": {
+     "vehicles_captured_30d": 241393,
+     "cameras": 4,
+     "searches_30d": 35,
+     "hotlist_hits_30d": 1065
+    },
+    "muskego pd": {
+     "vehicles_captured_30d": null,
+     "cameras": 9,
+     "searches_30d": 44,
+     "hotlist_hits_30d": 334
+    },
+    "neenah pd": {
+     "vehicles_captured_30d": 0,
+     "cameras": 12,
+     "searches_30d": 0,
+     "hotlist_hits_30d": null
+    },
+    "nekoosa pd": {
+     "vehicles_captured_30d": null,
+     "cameras": 6,
+     "searches_30d": 5,
+     "hotlist_hits_30d": 141
+    },
+    "new berlin pd": {
+     "vehicles_captured_30d": 398873,
+     "cameras": 10,
+     "searches_30d": 108,
+     "hotlist_hits_30d": 89
+    },
+    "new london pd": {
+     "vehicles_captured_30d": 0,
+     "cameras": 6,
+     "searches_30d": 0,
+     "hotlist_hits_30d": null
+    },
+    "oak creek pd": {
+     "vehicles_captured_30d": 372126,
+     "cameras": 16,
+     "searches_30d": 161,
+     "hotlist_hits_30d": 76
+    },
+    "oshkosh pd": {
+     "vehicles_captured_30d": 0,
+     "cameras": null,
+     "searches_30d": 0,
+     "hotlist_hits_30d": null
+    },
+    "pepin county so": {
+     "vehicles_captured_30d": null,
+     "cameras": 3,
+     "searches_30d": 6,
+     "hotlist_hits_30d": 15
+    },
+    "pleasant prairie pd": {
+     "vehicles_captured_30d": 310004,
+     "cameras": 8,
+     "searches_30d": 32,
+     "hotlist_hits_30d": 1308
+    },
+    "prescott pd": {
+     "vehicles_captured_30d": 101412,
+     "cameras": 4,
+     "searches_30d": 13,
+     "hotlist_hits_30d": 42
+    },
+    "racine pd": {
+     "vehicles_captured_30d": 241187,
+     "cameras": 37,
+     "searches_30d": 103,
+     "hotlist_hits_30d": 3642
+    },
+    "river falls pd": {
+     "vehicles_captured_30d": null,
+     "cameras": 9,
+     "searches_30d": 0,
+     "hotlist_hits_30d": 1
+    },
+    "saint croix falls pd": {
+     "vehicles_captured_30d": 78629,
+     "cameras": 3,
+     "searches_30d": null,
+     "hotlist_hits_30d": null
+    },
+    "saint francis pd": {
+     "vehicles_captured_30d": 212693,
+     "cameras": 5,
+     "searches_30d": 2,
+     "hotlist_hits_30d": 36
+    },
+    "sharon pd": {
+     "vehicles_captured_30d": 17095,
+     "cameras": 3,
+     "searches_30d": 0,
+     "hotlist_hits_30d": 12
+    },
+    "slinger pd": {
+     "vehicles_captured_30d": 154729,
+     "cameras": 5,
+     "searches_30d": 22,
+     "hotlist_hits_30d": 223
+    },
+    "stoughton pd": {
+     "vehicles_captured_30d": 0,
+     "cameras": 4,
+     "searches_30d": 0,
+     "hotlist_hits_30d": null
+    },
+    "sun prairie pd": {
+     "vehicles_captured_30d": 231868,
+     "cameras": 9,
+     "searches_30d": 145,
+     "hotlist_hits_30d": 379
+    },
+    "trempealeau county so": {
+     "vehicles_captured_30d": 2082,
+     "cameras": 3,
+     "searches_30d": 1,
+     "hotlist_hits_30d": null
+    },
+    "university of madison pd": {
+     "vehicles_captured_30d": 0,
+     "cameras": 6,
+     "searches_30d": 0,
+     "hotlist_hits_30d": null
+    },
+    "waupaca pd": {
+     "vehicles_captured_30d": null,
+     "cameras": 4,
+     "searches_30d": 0,
+     "hotlist_hits_30d": 35
+    },
+    "wausau pd": {
+     "vehicles_captured_30d": 227602,
+     "cameras": 20,
+     "searches_30d": 112,
+     "hotlist_hits_30d": 1304
+    },
+    "waushara county so": {
+     "vehicles_captured_30d": null,
+     "cameras": 7,
+     "searches_30d": 16,
+     "hotlist_hits_30d": 22
+    },
+    "west allis pd": {
+     "vehicles_captured_30d": null,
+     "cameras": 26,
+     "searches_30d": 515,
+     "hotlist_hits_30d": 5006
+    },
+    "weyauwega pd": {
+     "vehicles_captured_30d": 14181,
+     "cameras": 1,
+     "searches_30d": 0,
+     "hotlist_hits_30d": null
+    },
+    "whitewater pd": {
+     "vehicles_captured_30d": null,
+     "cameras": 13,
+     "searches_30d": null,
+     "hotlist_hits_30d": null
+    },
+    "winnebago county so": {
+     "vehicles_captured_30d": 0,
+     "cameras": 14,
+     "searches_30d": 1,
+     "hotlist_hits_30d": null
+    },
+    "rapids pd": {
+     "vehicles_captured_30d": 46028,
+     "cameras": 6,
+     "searches_30d": 61,
+     "hotlist_hits_30d": 177
+    }
+   },
+   "cameras": {
+    "total": 2106,
+    "flock": 1557
+   }
   }
  ]
 }

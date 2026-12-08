@@ -1567,6 +1567,76 @@
     "added": [],
     "removed": []
    }
+  },
+  {
+   "date": "2026-12-08",
+   "since": "2026-11-23",
+   "cameras": {
+    "total": 2106,
+    "added": 17,
+    "removed": 11,
+    "by_county": [
+     {
+      "county": "Milwaukee County",
+      "added": 12,
+      "removed": 1
+     },
+     {
+      "county": "Outagamie County",
+      "added": 0,
+      "removed": 4
+     },
+     {
+      "county": "Dodge County",
+      "added": 0,
+      "removed": 2
+     },
+     {
+      "county": "Pierce County",
+      "added": 2,
+      "removed": 0
+     },
+     {
+      "county": "Wood County",
+      "added": 2,
+      "removed": 0
+     },
+     {
+      "county": "Calumet County",
+      "added": 0,
+      "removed": 1
+     },
+     {
+      "county": "Dane County",
+      "added": 0,
+      "removed": 1
+     },
+     {
+      "county": "Fond du Lac County",
+      "added": 0,
+      "removed": 1
+     },
+     {
+      "county": "Langlade County",
+      "added": 0,
+      "removed": 1
+     },
+     {
+      "county": "Sawyer County",
+      "added": 1,
+      "removed": 0
+     }
+    ]
+   },
+   "portals": {
+    "new": [],
+    "gone": []
+   },
+   "status": [],
+   "agencies": {
+    "added": [],
+    "removed": []
+   }
   }
  ]
 }
