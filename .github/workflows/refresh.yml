@@ -8,9 +8,9 @@ name: refresh-and-deploy
 # The bounded retry below is workflow-level orchestration for a flaky shared
 # server, not pipeline logic: refresh.py itself remains one-path and fails
 # loudly, and if every attempt fails this run fails loudly too while the site
-# keeps serving the last committed data. Six tries five minutes apart, because
-# overpass-api.de's "at capacity" 502s pass within minutes (Dec. 7, 2026: two
-# refusals, then an answer three minutes later) and two tries 15 minutes apart
+# keeps serving the last committed data. Twelve tries five minutes apart, because
+# overpass-api.de's "at capacity" 502s come in spells (Dec. 7, 2026: the run
+# got through on its sixth try, 28 minutes in) and two tries 15 minutes apart
 # lost three Mondays of six. Its mirrors are no fallback: one was down and the
 # other served data four months old.
 
@@ -46,15 +46,15 @@ jobs:
           pip install -r pipeline/requirements.txt
           python -m unittest discover tests
 
-      - name: Refresh data (up to six tries, five minutes apart)
+      - name: Refresh data (up to 12 tries, five minutes apart)
         run: |
-          for attempt in 1 2 3 4 5 6; do
+          for attempt in 1 2 3 4 5 6 7 8 9 10 11 12; do
             python pipeline/refresh.py && exit 0
-            [ "$attempt" = 6 ] && break
+            [ "$attempt" = 12 ] && break
             echo "Attempt $attempt failed; trying again in five minutes."
             sleep 300
           done
-          echo "All six attempts failed."
+          echo "All 12 attempts failed."
           exit 1
 
       - name: Audit refreshed data (blocks the commit on any failure)
