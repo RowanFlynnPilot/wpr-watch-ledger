@@ -1637,6 +1637,46 @@
     "added": [],
     "removed": []
    }
+  },
+  {
+   "date": "2026-12-15",
+   "since": "2026-12-08",
+   "cameras": {
+    "total": 2106,
+    "added": 4,
+    "removed": 4,
+    "by_county": [
+     {
+      "county": "Wood County",
+      "added": 3,
+      "removed": 1
+     },
+     {
+      "county": "Milwaukee County",
+      "added": 0,
+      "removed": 2
+     },
+     {
+      "county": "Fond du Lac County",
+      "added": 1,
+      "removed": 0
+     },
+     {
+      "county": "Ozaukee County",
+      "added": 0,
+      "removed": 1
+     }
+    ]
+   },
+   "portals": {
+    "new": [],
+    "gone": []
+   },
+   "status": [],
+   "agencies": {
+    "added": [],
+    "removed": []
+   }
   }
  ]
 }
