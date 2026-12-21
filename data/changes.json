@@ -1677,6 +1677,76 @@
     "added": [],
     "removed": []
    }
+  },
+  {
+   "date": "2026-12-21",
+   "since": "2026-12-15",
+   "cameras": {
+    "total": 2103,
+    "added": 9,
+    "removed": 12,
+    "by_county": [
+     {
+      "county": "Portage County",
+      "added": 6,
+      "removed": 0
+     },
+     {
+      "county": "Wood County",
+      "added": 1,
+      "removed": 5
+     },
+     {
+      "county": "Marinette County",
+      "added": 0,
+      "removed": 2
+     },
+     {
+      "county": "Brown County",
+      "added": 0,
+      "removed": 1
+     },
+     {
+      "county": "Columbia County",
+      "added": 1,
+      "removed": 0
+     },
+     {
+      "county": "Kenosha County",
+      "added": 1,
+      "removed": 0
+     },
+     {
+      "county": "Oconto County",
+      "added": 0,
+      "removed": 1
+     },
+     {
+      "county": "Outagamie County",
+      "added": 0,
+      "removed": 1
+     },
+     {
+      "county": "Unplaced",
+      "added": 0,
+      "removed": 1
+     },
+     {
+      "county": "Waukesha County",
+      "added": 0,
+      "removed": 1
+     }
+    ]
+   },
+   "portals": {
+    "new": [],
+    "gone": []
+   },
+   "status": [],
+   "agencies": {
+    "added": [],
+    "removed": []
+   }
   }
  ]
 }
