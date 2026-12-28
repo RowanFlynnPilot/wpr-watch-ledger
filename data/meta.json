@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-21T17:49:27Z",
-  "camera_count": 2103,
-  "flock_camera_count": 1553,
+  "generated": "2026-12-28T18:48:12Z",
+  "camera_count": 2100,
+  "flock_camera_count": 1551,
   "agency_count": 301,
   "portal_count": 61,
   "hand_read_portal_count": 3,
@@ -48,7 +48,7 @@
     "in_network": 17,
     "national_rows": 2589
   },
-  "stale_portal_count": 14,
+  "stale_portal_count": 15,
   "national": {
     "us_portal_count": 1708,
     "states_with_portals": 45,
